@@ -11,7 +11,7 @@ I build and sell **[BoltSync](https://tryboltsync.com)**, offline-first billing 
 - **Runs offline:** several PCs in one shop share a database over the local network
 - **Licensing:** paid plans that work offline, using signed device licences
 - **Safety:** 130 database migrations shipped to live shops without losing data, encrypted backups to Google Drive, and 110 automated test files
-- **Releases:** auto-updating Windows installer, now on v1.0.9 ([downloads](https://github.com/Alternat1v3/billing-releases/releases))
+- **Releases:** auto-updating Windows installer, now on v1.0.10 ([downloads](https://github.com/Alternat1v3/billing-releases/releases))
 
 The source is private because it's a commercial product. I'm happy to walk through it on a call.
 
