@@ -47,7 +47,7 @@ Also used: C# (WPF) and Kotlin, for an app that turns an Android tablet into a s
 <p><a href="https://github.com/Alternat1v3/CollaboraX">Code</a></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/Alternat1v3/toxic-comment-classifier"><img src="https://raw.githubusercontent.com/Alternat1v3/toxic-comment-classifier/HEAD/docs/screenshots/moderation-lab.png" alt="SafeChat screenshot"></a>
+<a href="https://github.com/Alternat1v3/toxic-comment-classifier"><img src="https://raw.githubusercontent.com/Alternat1v3/toxic-comment-classifier/HEAD/docs/screenshots/admin-dashboard.png" alt="SafeChat screenshot"></a>
 <h3>SafeChat</h3>
 <p>Real-time chat that labels toxic messages with a BERT model I fine-tuned, with a dashboard for moderators. My final-year project, rebuilt.</p>
 <p><sub>Django Channels · React · PyTorch</sub></p>
