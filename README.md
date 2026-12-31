@@ -74,3 +74,5 @@ Also used: C# (WPF) and Kotlin, for an app that turns an Android tablet into a s
 **Education:** BS Computer Science, Virtual University of Pakistan (2025)
 
 **Looking for:** remote full-stack, junior developer or technical support engineer roles.
+
+![Profile views](https://komarev.com/ghpvc/?username=Alternat1v3&label=Profile%20views&color=475569&style=flat-square)
